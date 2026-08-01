@@ -1,0 +1,24 @@
+[
+    {
+        "age": 8,
+        "capacity": 88.0,
+        "laps": 30,
+        "name": "Ferrari",
+        "number": 123,
+        "races": 6,
+        "speed": 90.0,
+        "team": "first",
+        "type": "Racer"
+    },
+    {
+        "age": 5,
+        "capacity": 5.0,
+        "crew": 7,
+        "name": "Ambulance",
+        "number": 5,
+        "reliability": 99.0,
+        "speed": 60.0,
+        "team": "second",
+        "type": "SupportVehicle"
+    }
+]
